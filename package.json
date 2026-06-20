@@ -16,23 +16,31 @@
 
     "cap:sync": "npm run sync:www && npx cap sync",
 
+    "cap:add:ios": "npm run sync:www && npx cap add ios",
+
     "cap:android": "npm run cap:sync && npx cap open android",
 
-    "mobile:android": "npm run cap:android"
+    "cap:ios": "npm run cap:sync && npx cap open ios",
+
+    "mobile:android": "npm run cap:android",
+
+    "mobile:ios": "npm run cap:ios"
 
   },
 
   "dependencies": {
 
-    "@capacitor/android": "^7.2.0",
+    "@capacitor/android": "^8.4.1",
 
-    "@capacitor/app": "^7.0.1",
+    "@capacitor/app": "^8.1.0",
 
-    "@capacitor/core": "^7.2.0",
+    "@capacitor/core": "^8.4.1",
 
-    "@capacitor/splash-screen": "^7.0.1",
+    "@capacitor/ios": "^8.4.1",
 
-    "@capacitor/status-bar": "^7.0.1",
+    "@capacitor/splash-screen": "^8.0.1",
+
+    "@capacitor/status-bar": "^8.0.2",
 
     "dotenv": "^16.4.5",
 
@@ -42,7 +50,7 @@
 
   "devDependencies": {
 
-    "@capacitor/cli": "^7.2.0"
+    "@capacitor/cli": "^8.4.1"
 
   },
 
@@ -50,7 +58,9 @@
 
     "platforms": [
 
-      "android"
+      "android",
+
+      "ios"
 
     ]
 
