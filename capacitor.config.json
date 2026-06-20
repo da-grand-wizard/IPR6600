@@ -1,0 +1,9 @@
+{
+  "appId": "com.robotsforeveryone.app",
+  "appName": "Robots for Everyone",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  }
+}
