@@ -1,6 +1,6 @@
 # Robots for Everyone — Phone App
 
-The phone app uses [Capacitor](https://capacitorjs.com/) to wrap the same website UI in a native Android (and optionally iOS) shell.
+The phone app uses [Capacitor](https://capacitorjs.com/) to wrap the same website UI in native Android and iPhone shells.
 
 ## Prerequisites
 
@@ -37,6 +37,14 @@ npm run cap:sync
 apiBaseUrl: "http://10.0.2.2:3000",
 ```
 
+**Local testing on iPhone Simulator** (with `npm start` on your Mac):
+
+```javascript
+apiBaseUrl: "http://localhost:3000",
+```
+
+For a real iPhone, use the HTTPS URL of your deployed server.
+
 ## Run on Android
 
 ```bash
@@ -54,11 +62,19 @@ npx cap run android
 
 ## Run on iOS (Mac only)
 
+Create the iOS project once:
+
 ```bash
-npx cap add ios
-npm run cap:sync
-npx cap open ios
+npm run cap:add:ios
 ```
+
+Then open it in Xcode:
+
+```bash
+npm run mobile:ios
+```
+
+This opens Xcode. Select an iPhone simulator or connected iPhone, then click **Run**.
 
 ## After website changes
 
